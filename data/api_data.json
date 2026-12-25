@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-25T10:39:52.107Z",
+  "lastUpdated": "2026-12-25T10:49:49.340Z",
   "activeStation": "Penn Station New York",
   "activeWindow": "live",
-  "scrapeTime": "111614ms",
+  "scrapeTime": "108602ms",
   "currentBoard": [],
   "recentlyDeparted": [],
   "predictions": [],
